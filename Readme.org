@@ -1,0 +1,15 @@
+* semantic-namespace/contract.error
+
+** rationale
+
+
+
+** clojars info
+https://clojars.org/com.github.semantic-namespace/contract.error
+
+** usage
+https://github.com/semantic-namespace/contract.error/blob/main/test/semantic_namespace/error_test.clj
+
+** License
+
+https://opensource.org/licenses/MIT
